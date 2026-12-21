@@ -1,0 +1,20 @@
+METTRE LE SITE EN LIGNE AVEC LA MISE À JOUR AUTOMATIQUE (gratuit, avec GitHub)
+
+1. Crée un compte sur https://github.com puis un nouveau dépôt public (New repository),
+   par exemple "palette-bonsecours". La branche doit s'appeler "main".
+2. Dans le dépôt : Settings > Pages > Source : choisis "GitHub Actions".
+3. Add file > Upload files : glisse TOUT le contenu du dossier "examen"
+   (les pages, css, img, maj et .github), puis Commit changes.
+   Vérifie que le dossier ".github" est bien arrivé : c'est lui qui lance la mise à jour.
+4. Onglet Actions : la tâche "Mise à jour AFTT et publication" démarre.
+   Quand elle est verte, l'adresse du site s'affiche dedans.
+
+Ensuite, tout est automatique : une mise à jour chaque matin et chaque soir.
+Pour la lancer tout de suite : Actions > Mise à jour AFTT et publication > Run workflow.
+
+Si l'AFTT ne répond pas, le site garde les dernières données et la tâche devient rouge.
+
+Dans competition.html, ne supprime pas les repères <!-- maj:... --> : le programme écrit
+entre eux. Tout le reste peut être modifié librement.
+
+Sans GitHub, sur un ordinateur avec Node.js :  node maj/maj.mjs

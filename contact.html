@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Bon Secours - Accueil</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+<body>
+	<header class="entete">
+    <div class="conteneur-header">
+        <!-- Lien avec le logo et le titre du club -->
+        <a href="index.html" class="marque-lien">
+            <img src="img/logo-palette-bonsecouroise.jpg" alt="La Palette Bon-Secours" id="logo">
+            <span class="marque-titre">La Palette Bon-Secours</span>
+        </a>
+		
+		<!-- case à cocher cachée qui gère l'ouverture du menu -->
+			<input type="checkbox" id="menu-toggle">
+			<label for="menu-toggle" class="burger"><span></span><span></span><span></span></label>
+
+        <!-- Menu de navigation principal -->
+        <nav class="navtop" aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li class="a-sousmenu">
+                    <a href="club.html" aria-haspopup="true">Le club</a>
+                    <ul class="sousmenu">
+                        <li><a href="entrainement.html">Entraînement</a></li>
+                    </ul>
+                </li>
+                <li><a href="competition.html">Compétition</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+                <li><a href="informations.html">Informations</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+	<main id="contenu">
+
+        <section class="page-intro">
+            <div class="conteneur">
+                <p class="sur-titre">Salle de la Verte Chasse · 7600 Péruwelz</p>
+                <h1>Contact</h1>
+                <p class="intro-sous-titre">Une question sur l’inscription dès 7 ans, les horaires, les équipes ou le sponsoring ? Écrivez-nous ou passez à la salle.</p>
+            </div>
+        </section>
+
+        <section class="contenu">
+            <div class="conteneur texte-page">
+                <h2>Venir nous rencontrer</h2>
+                <p>
+                    Une question sur le club, l’inscription d’un enfant dès 7 ans, les horaires ou le sponsoring
+                    ? N’hésitez pas à nous écrire : nous vous répondrons dès que possible. Vous pouvez nous
+                    joindre par téléphone ou par e-mail, ou utiliser le formulaire ci-dessous en indiquant votre
+                    nom, votre adresse e-mail et votre message. Notre salle se trouve à la Verte Chasse, à 7600
+                    Péruwelz.
+                </p>
+                <p>
+                    Le plus simple pour faire connaissance est de passer lors d’une soirée de jeu libre, le
+                    lundi ou le jeudi de 18h à 22h : vous serez accueilli par des membres heureux de vous
+                    expliquer le fonctionnement du club et de vous faire essayer le jeu. Venez à plusieurs si
+                    vous le souhaitez : essayer le <strong>tennis de table</strong> avec un proche est souvent le
+                    meilleur moyen de se lancer. À très bientôt à la Palette !
+                </p>
+            </div>
+        </section>
+
+        <section class="section-alternee">
+            <div class="conteneur contact">
+                <div class="contact-bloc">
+                    <h2>Coordonnées</h2>
+                    <address>
+                        Salle de la Verte Chasse<br>
+                        7600 Péruwelz
+                    </address>
+                    <p>Téléphone : <a href="tel:+32496347187">+32 496 34 71 87</a></p>
+                    <p>E-mail : <a href="mailto:Palettebonsecours.h290@gmail.com">Palettebonsecours.h290@gmail.com</a></p>
+                    <p>Matricule AFTT : <strong>H.290</strong> (depuis 1969)</p>
+                    <p>
+                        Réseaux :
+                        <a href="https://www.facebook.com/groups/59143384243" target="_blank" rel="noopener" class="lien-facebook-inline">
+                            <img src="img/logo_facebook.webp" alt="Icône Facebook" class="icone-fb">
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-bloc">
+                    <h2>Écrivez-nous</h2>
+                    <form action="mailto:Palettebonsecours.h290@gmail.com" method="post" enctype="text/plain">
+                        <fieldset>
+                            <legend>Formulaire de contact</legend>
+                            <div class="champ">
+                                <label for="nom">Nom</label>
+                                <input type="text" id="nom" name="nom" autocomplete="name" required>
+                            </div>
+                            <div class="champ">
+                                <label for="email">Adresse e-mail</label>
+                                <input type="email" id="email" name="email" autocomplete="email" required>
+                            </div>
+                            <div class="champ">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button class="bouton" type="submit">Envoyer le message</button>
+                        </fieldset>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="contenu">
+            <div class="conteneur">
+                <h2>Horaires</h2>
+                <div class="conteneur-tableau">
+                    <table>
+                        <caption>Horaires du club</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Jour</th>
+                                <th scope="col">Activité</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lundi</td>
+                                <td>Jeu libre, de 18h à 22h</td>
+                            </tr>
+                            <tr>
+                                <td>Mardi</td>
+                                <td>Entraînement dirigé</td>
+                            </tr>
+                            <tr>
+                                <td>Jeudi</td>
+                                <td>Jeu libre, de 18h à 22h</td>
+                            </tr>
+                            <tr>
+                                <td>Vendredi soir ou samedi</td>
+                                <td>Rencontres de championnat</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+	
+	<footer class="pied">
+		<p>La Palette Bon-Secours · Péruwelz (Fondé en 1969 · Matricule H.290)</p>
+		<p>
+			<a href="https://www.facebook.com/groups/59143384243" target="_blank" rel="noopener" class="lien-facebook-inline">
+				<img src="img/logo_facebook.webp" alt="Icône Facebook" class="icone-fb">
+			</a>
+	</footer>
+</body>
+</html>

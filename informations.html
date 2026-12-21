@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Bon Secours - Accueil</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+<body>
+	<header class="entete">
+    <div class="conteneur-header">
+        <!-- Lien avec le logo et le titre du club -->
+        <a href="index.html" class="marque-lien">
+            <img src="img/logo-palette-bonsecouroise.jpg" alt="La Palette Bon-Secours" id="logo">
+            <span class="marque-titre">La Palette Bon-Secours</span>
+        </a>
+		<!-- case à cocher cachée qui gère l'ouverture du menu -->
+			<input type="checkbox" id="menu-toggle">
+			<label for="menu-toggle" class="burger"><span></span><span></span><span></span></label>
+        <!-- Menu de navigation principal -->
+        <nav class="navtop" aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li class="a-sousmenu">
+                    <a href="club.html" aria-haspopup="true">Le club</a>
+                    <ul class="sousmenu">
+                        <li><a href="entrainement.html">Entraînement</a></li>
+                    </ul>
+                </li>
+                <li><a href="competition.html">Compétition</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="informations.html" aria-current="page">Informations</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+	
+	<main id="contenu">
+
+        <section class="page-intro">
+            <div class="conteneur">
+                <p class="sur-titre">Projet web · La Palette Bon-Secours</p>
+                <h1>Informations</h1>
+                <p class="intro-sous-titre">Mentions sur le projet, structure technique et maquettes d’interface.</p>
+            </div>
+        </section>
+
+        <section class="contenu">
+            <div class="conteneur texte-page">
+                <h2>Auteur du projet</h2>
+                <p><strong>Nom :</strong>Cauvain Loan</p>
+                <p><strong>E-mail :</strong>loan.cauvain@std.heh.be</p>
+
+                <h2>À propos du site</h2>
+                <p>Ce site est un projet individuel réalisé dans le cadre du cours de Développement web. Il présente le club de tennis de table La Palette Bon-Secours de Péruwelz. Il est codé en HTML5 et en CSS, avec une seule feuille de style externe.</p>
+            </div>
+        </section>
+
+        <section class="section-alternee">
+            <div class="conteneur">
+                <h2>Maquettes</h2>
+                <figure class="illustration">
+                    <img src="img/wireframes-complet (1).svg" alt="Maquette dans la version ordinateur, tablette, téléphone">
+                    <figcaption>Maquette</figcaption>
+                </figure>
+            </div>
+        </section>
+
+    </main>
+<footer class="pied">
+		<p>La Palette Bon-Secours · Péruwelz (Fondé en 1969 · Matricule H.290)</p>
+		<p>
+			<a href="https://www.facebook.com/groups/59143384243" target="_blank" rel="noopener" class="lien-facebook-inline">
+				<img src="img/logo_facebook.webp" alt="Icône Facebook" class="icone-fb">
+			</a>
+		</p>
+	</footer>
+</body>
+</html>

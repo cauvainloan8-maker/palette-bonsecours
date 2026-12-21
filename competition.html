@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Bon Secours - Compétition</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+<body>
+	<header class="entete">
+    <div class="conteneur-header">
+        <!-- Lien avec le logo et le titre du club -->
+        <a href="index.html" class="marque-lien">
+            <img src="img/logo-palette-bonsecouroise.jpg" alt="La Palette Bon-Secours" id="logo">
+            <span class="marque-titre">La Palette Bon-Secours</span>
+        </a>
+		<!-- case à cocher cachée qui gère l'ouverture du menu -->
+			<input type="checkbox" id="menu-toggle">
+			<label for="menu-toggle" class="burger"><span></span><span></span><span></span></label>
+        <!-- Menu de navigation principal -->
+        <nav class="navtop" aria-label="Navigation principale">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li class="a-sousmenu">
+                    <a href="club.html" aria-haspopup="true">Le club</a>
+                    <ul class="sousmenu">
+                        <li><a href="entrainement.html">Entraînement</a></li>
+                    </ul>
+                </li>
+                <li><a href="competition.html" aria-current="page">Compétition</a></li>
+                <li><a href="sponsors.html">Sponsors</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="informations.html">Informations</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main id="contenu">
+<section class="page-intro">
+    <div class="conteneur">
+        <div class="hero-competition">
+            <div>
+        <nav class="fil-ariane" aria-label="Fil d'Ariane">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li>Compétition</li>
+            </ul>
+        </nav>
+        <p class="sur-titre tiret">Saison <!-- maj:saison -->2026-2027<!-- /maj:saison --></p>
+        <h1><!-- maj:titre -->Quinze équipes en championnat.<!-- /maj:titre --></h1>
+        <p class="intro-sous-titre">Classements officiels AFTT, club H.290.</p>
+            </div>
+            <img src="img/table.jpeg" alt="Raquette et balle posées sur une table de tennis de table">
+        </div>
+    </div>
+</section>
+
+<nav class="onglets" aria-label="Sections de la page">
+    <div class="conteneur">
+        <ul>
+            <li><a href="#equipes">Équipes</a></li>
+            <li><a href="#choix-equipe">Calendrier</a></li>
+            <li><a href="#classements">Classements</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- boutons radio cachés : ils filtrent les équipes et les matchs sans JavaScript -->
+<input type="radio" name="categorie" id="cat-toutes" class="filtre-radio" checked>
+<input type="radio" name="categorie" id="cat-hommes" class="filtre-radio">
+<input type="radio" name="categorie" id="cat-dames" class="filtre-radio">
+<input type="radio" name="matchs" id="matchs-tous" class="filtre-radio" checked>
+<input type="radio" name="matchs" id="matchs-passes" class="filtre-radio">
+<input type="radio" name="matchs" id="matchs-venir" class="filtre-radio">
+
+<section class="contenu competition" id="equipes">
+    <div class="conteneur">
+        <h2>Nos équipes</h2>
+        <div class="barre-filtres filtres-categorie">
+            <div class="filtres">
+                <label for="cat-toutes">Toutes</label>
+                <label for="cat-hommes">Hommes</label>
+                <label for="cat-dames">Dames</label>
+            </div>
+            <ul class="chiffres-equipes"><!-- maj:chiffres -->
+                <li>Équipes : <strong>15</strong></li>
+                <li>Sur le podium : <strong>2</strong></li>
+                <li>Points : <strong>277</strong></li>
+            <!-- /maj:chiffres --></ul>
+        </div>
+        <div class="conteneur-tableau tableau-large">
+            <table class="tableau-equipes">
+                <caption class="lecture-seule">Position de nos équipes dans leur division</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Équipe</th>
+                        <th scope="col">Division</th>
+                        <th scope="col">Position</th>
+                        <th scope="col">Points</th>
+                        <th scope="col"><span class="lecture-seule">Calendrier</span></th>
+                    </tr>
+                </thead>
+                <tbody><!-- maj:equipes -->
+                    <tr class="ligne-hommes">
+                        <th scope="row">Équipe première</th>
+                        <td class="col-division"><a href="#division-9695">Super Division - Hommes</a></td>
+                        <td class="col-position">8<sup>e</sup></td>
+                        <td class="col-points">14<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-premiere">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours A</th>
+                        <td class="col-division"><a href="#division-9501">Division 3C - National - Hommes</a></td>
+                        <td class="col-position">8<sup>e</sup></td>
+                        <td class="col-points">18<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-a">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours B</th>
+                        <td class="col-division"><a href="#division-9617">Division 1A - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">6<sup>e</sup></td>
+                        <td class="col-points">22<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-b">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours C</th>
+                        <td class="col-division"><a href="#division-9619">Division 2A - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">6<sup>e</sup></td>
+                        <td class="col-points">18<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-c">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours D</th>
+                        <td class="col-division"><a href="#division-9620">Division 2B - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">8<sup>e</sup></td>
+                        <td class="col-points">16<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-d">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours E</th>
+                        <td class="col-division"><a href="#division-9624">Division 3B - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">3<sup>e</sup></td>
+                        <td class="col-points">23<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-e">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours F</th>
+                        <td class="col-division"><a href="#division-9629">Division 4A - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">5<sup>e</sup></td>
+                        <td class="col-points">24<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-f">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours G</th>
+                        <td class="col-division"><a href="#division-9630">Division 4B - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">4<sup>e</sup></td>
+                        <td class="col-points">22<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-g">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours H</th>
+                        <td class="col-division"><a href="#division-9631">Division 4C - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">9<sup>e</sup></td>
+                        <td class="col-points">18<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-h">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours I</th>
+                        <td class="col-division"><a href="#division-9641">Division 5C - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">7<sup>e</sup></td>
+                        <td class="col-points">22<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-i">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours J</th>
+                        <td class="col-division"><a href="#division-9642">Division 5D - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">11<sup>e</sup></td>
+                        <td class="col-points">13<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-j">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours K</th>
+                        <td class="col-division"><a href="#division-9659">Division 6G - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">3<sup>e</sup></td>
+                        <td class="col-points">25<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-k">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours L</th>
+                        <td class="col-division"><a href="#division-9656">Division 6D - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">8<sup>e</sup></td>
+                        <td class="col-points">14<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-l">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-hommes">
+                        <th scope="row">Palette Bon-Secours M</th>
+                        <td class="col-division"><a href="#division-9658">Division 6F - Prov. Hainaut - Hommes</a></td>
+                        <td class="col-position">9<sup>e</sup></td>
+                        <td class="col-points">12<span> points</span></td>
+                        <td class="col-lien"><a href="#equipe-m">Calendrier →</a></td>
+                    </tr>
+                    <tr class="ligne-dames">
+                        <th scope="row">Palette Bon-Secours A (Dames)</th>
+                        <td class="col-division"><a href="#division-9675">Division 2A - Prov. Hainaut - Dames</a></td>
+                        <td class="col-position">11<sup>e</sup></td>
+                        <td class="col-points">16<span> points</span></td>
+                        <td class="col-lien"><a href="#dames-a">Calendrier →</a></td>
+                    </tr>
+                <!-- /maj:equipes --></tbody>
+            </table>
+        </div>
+        <p class="source"><!-- maj:source -->Mis à jour le 21 décembre 2026 à 23:47. Source : <a href="https://data.aftt.be/interclubs/rankings.php" target="_blank" rel="noopener">AFTT Data</a>.<!-- /maj:source --></p>
+    </div>
+</section>
+
+<section class="section-alternee competition">
+    <div class="conteneur">
+    <!-- un calendrier s'affiche quand on clique sur une équipe (:target) -->
+    <!-- maj:calendriers -->
+    <article class="calendrier-equipe" id="equipe-premiere">
+        <h2>Calendrier — Équipe première</h2>
+        <p class="resume">Super Division - Hommes · 8<sup>e</sup> · 14 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Semaine 1</span><span>La Villette</span><strong class="score defaite">5–1<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 2</span><span class="nous">Bon-Secours</span><strong class="score defaite">1–5<span class="lecture-seule"> (Défaite)</span></strong><span>Sokah</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 3</span><span>Castellinoise</span><strong class="score defaite">5–1<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 4</span><span>Diest</span><strong class="score defaite">6–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 5</span><span>Virton</span><strong class="score defaite">5–1<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 6</span><span class="nous">Bon-Secours</span><strong class="score nul">3–3<span class="lecture-seule"> (Match nul)</span></strong><span>Vedrinamur</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 7</span><span>Don Bosco</span><strong class="score victoire">2–4<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 8</span><span class="nous">Bon-Secours</span><strong class="score defaite">1–5<span class="lecture-seule"> (Défaite)</span></strong><span>Logis Auderghem</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 9</span><span>Aye</span><strong class="score victoire">2–4<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours</span><span class="semaine">Sem. 09</span></li>
+        </ul>
+        <p class="aide">Aucune autre rencontre publiée par l’AFTT pour le moment.</p>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9695" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-a">
+        <h2>Calendrier — Palette Bon-Secours A</h2>
+        <p class="resume">Division 3C - National - Hommes · 8<sup>e</sup> · 18 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Semaine 1</span><span class="nous">Bon-Secours A</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>Nodo A</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 2</span><span>Hasselt A</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 3</span><span class="nous">Bon-Secours A</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Andenne A</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 4</span><span>Hamme A</span><strong class="score defaite">11–5<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 5</span><span class="nous">Bon-Secours A</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>Gullegem B</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 6</span><span>Diest B</span><strong class="score victoire">3–13<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 7</span><span class="nous">Bon-Secours A</span><span class="score">Forfait général</span><span>Turnhout A</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 8</span><span class="nous">Bon-Secours A</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Manage A</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 9</span><span>Vedrinamur B</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 10</span><span class="nous">Bon-Secours A</span><strong class="score defaite">5–11<span class="lecture-seule"> (Défaite)</span></strong><span>Braine l'Alleud C</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 11</span><span>Minerois A</span><strong class="score defaite">16–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 12</span><span>Nodo A</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 13</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Hasselt A</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 14</span><span>Andenne A</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 15</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Hamme A</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 16</span><span>Gullegem B</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 17</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Diest B</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 18</span><span>Turnhout A</span><span class="score">Forfait général</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 19</span><span>Manage A</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 20</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Vedrinamur B</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 21</span><span>Braine l'Alleud C</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 22</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Minerois A</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9501_A" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-b">
+        <h2>Calendrier — Palette Bon-Secours B</h2>
+        <p class="resume">Division 1A - Prov. Hainaut - Hommes · 6<sup>e</sup> · 22 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>Bosquet CTT NC A</span><strong class="score victoire">3–13<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours B</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Chatelet B</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>Frameries A</span><strong class="score defaite">16–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours B</span><strong class="score victoire">12–4<span class="lecture-seule"> (Victoire)</span></strong><span>Thuin B</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Saint-Piat B</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours B</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Les Templiers A</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Luttre A</span><strong class="score defaite">9–7<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Cajmir E</span><strong class="score defaite">11–5<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours B</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Neufvilles Senne C</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Don Bosco C</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours B</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Le Roeulx B</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Bosquet CTT NC A</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Chatelet B</span><span class="score">À jouer</span><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Frameries A</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Thuin B</span><span class="score">À jouer</span><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Saint-Piat B</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Les Templiers A</span><span class="score">À jouer</span><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Luttre A</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Cajmir E</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span>Neufvilles Senne C</span><span class="score">À jouer</span><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours B</span><span class="score">À jouer</span><span>Don Bosco C</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Le Roeulx B</span><span class="score">À jouer</span><span class="nous">Bon-Secours B</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9617_B" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-c">
+        <h2>Calendrier — Palette Bon-Secours C</h2>
+        <p class="resume">Division 2A - Prov. Hainaut - Hommes · 6<sup>e</sup> · 18 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours C</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Le Roeulx C</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Ping La Louviere D</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours C</span><strong class="score defaite">6–10<span class="lecture-seule"> (Défaite)</span></strong><span>Ping 2000 Ecaus. A</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours C</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Don Bosco D</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Palette Leuzoise B</span><strong class="score defaite">16–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours C</span><strong class="score defaite">6–10<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Huissignies A</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Palette De Blicquy A</span><span class="score">Forfait général</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Dour A</span><strong class="score defaite">13–3<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours C</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>CTT Stree A</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours C</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Cajmir F</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span>Dynamic Flenu A</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Le Roeulx C</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours C</span><span class="score">À jouer</span><span>Ping La Louviere D</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Ping 2000 Ecaus. A</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Don Bosco D</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours C</span><span class="score">À jouer</span><span>Palette Leuzoise B</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Palette Huissignies A</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours C</span><span class="score">Forfait général</span><span>Palette De Blicquy A</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours C</span><span class="score">À jouer</span><span>Dour A</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span>CTT Stree A</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span>Cajmir F</span><span class="score">À jouer</span><span class="nous">Bon-Secours C</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours C</span><span class="score">À jouer</span><span>Dynamic Flenu A</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9619_C" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-d">
+        <h2>Calendrier — Palette Bon-Secours D</h2>
+        <p class="resume">Division 2B - Prov. Hainaut - Hommes · 8<sup>e</sup> · 16 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>CP Montois C</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours D</span><strong class="score defaite">3–13<span class="lecture-seule"> (Défaite)</span></strong><span>Allain A</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>Snooping A</span><span class="score">Forfait général</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span>Buffalo Couillet A</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span class="nous">Bon-Secours D</span><strong class="score defaite">6–10<span class="lecture-seule"> (Défaite)</span></strong><span>Rppc Pecq B</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Herseaux B</span><strong class="score defaite">16–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours D</span><strong class="score victoire">15–1<span class="lecture-seule"> (Victoire)</span></strong><span>Kitch Mouscron A</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span class="nous">Bon-Secours D</span><strong class="score victoire">12–4<span class="lecture-seule"> (Victoire)</span></strong><span>Luttre B</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span>Gpv Ath B</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Palette Leuzoise C</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours D</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Cajmir G</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours D</span><span class="score">À jouer</span><span>CP Montois C</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Allain A</span><span class="score">À jouer</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours D</span><span class="score">Forfait général</span><span>Snooping A</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span class="nous">Bon-Secours D</span><span class="score">À jouer</span><span>Buffalo Couillet A</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span>Rppc Pecq B</span><span class="score">À jouer</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours D</span><span class="score">À jouer</span><span>Herseaux B</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>Kitch Mouscron A</span><span class="score">À jouer</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span>Luttre B</span><span class="score">À jouer</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours D</span><span class="score">À jouer</span><span>Gpv Ath B</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours D</span><span class="score">À jouer</span><span>Palette Leuzoise C</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Cajmir G</span><span class="score">À jouer</span><span class="nous">Bon-Secours D</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9620_D" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-e">
+        <h2>Calendrier — Palette Bon-Secours E</h2>
+        <p class="resume">Division 3B - Prov. Hainaut - Hommes · 3<sup>e</sup> · 23 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>Palette Huissignies B</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours E</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Saint-Piat D</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>Gpv Ath D</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours E</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>Royal Trefle Lens - Herchies A</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Allain D</span><span class="score">Forfait général</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours E</span><strong class="score victoire">14–2<span class="lecture-seule"> (Victoire)</span></strong><span>Les Templiers C</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Peissant-Vellereille A</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span class="nous">Bon-Secours E</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Colfontaine-Flenu B</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span>R.R. Basecles A</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Neufvilles Senne F</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours E</span><strong class="score victoire">16–0 <small>forfait</small><span class="lecture-seule"> (Victoire)</span></strong><span>Don Bosco E</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours E</span><span class="score">À jouer</span><span>Palette Huissignies B</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Saint-Piat D</span><span class="score">À jouer</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours E</span><span class="score">À jouer</span><span>Gpv Ath D</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Royal Trefle Lens - Herchies A</span><span class="score">À jouer</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours E</span><span class="score">Forfait général</span><span>Allain D</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Les Templiers C</span><span class="score">À jouer</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours E</span><span class="score">À jouer</span><span>Peissant-Vellereille A</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span>Colfontaine-Flenu B</span><span class="score">À jouer</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours E</span><span class="score">À jouer</span><span>R.R. Basecles A</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours E</span><span class="score">À jouer</span><span>Neufvilles Senne F</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Don Bosco E</span><span class="score">À jouer</span><span class="nous">Bon-Secours E</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9624_E" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-f">
+        <h2>Calendrier — Palette Bon-Secours F</h2>
+        <p class="resume">Division 4A - Prov. Hainaut - Hommes · 5<sup>e</sup> · 24 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours F</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Allain F</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Essor Luna Marquain A</span><strong class="score defaite">9–7<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours F</span><strong class="score victoire">12–4<span class="lecture-seule"> (Victoire)</span></strong><span>Vaulx B</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours F</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Snooping C</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Palette Leuzoise D</span><strong class="score defaite">11–5<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours F</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Herseaux E</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Antoing B</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Don Bosco G</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours F</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Herseaux C</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours F</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Kitch Mouscron C</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span>Dottignie A</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Allain F</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours F</span><span class="score">À jouer</span><span>Essor Luna Marquain A</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Vaulx B</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Snooping C</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours F</span><span class="score">À jouer</span><span>Palette Leuzoise D</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Herseaux E</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours F</span><span class="score">À jouer</span><span>Antoing B</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours F</span><span class="score">À jouer</span><span>Don Bosco G</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span>Herseaux C</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span>Kitch Mouscron C</span><span class="score">À jouer</span><span class="nous">Bon-Secours F</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours F</span><span class="score">À jouer</span><span>Dottignie A</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9629_F" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-g">
+        <h2>Calendrier — Palette Bon-Secours G</h2>
+        <p class="resume">Division 4B - Prov. Hainaut - Hommes · 4<sup>e</sup> · 22 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours G</span><strong class="score defaite">7–9<span class="lecture-seule"> (Défaite)</span></strong><span>Wodecq B</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Palette Villoise Quievrain C</span><strong class="score defaite">9–7<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours G</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Kitch Mouscron B</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span>Vaulx C</span><span class="score">Forfait général</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span class="nous">Bon-Secours G</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Herseaux D</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Allain E</span><strong class="score victoire">4–12<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours G</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Don Bosco F</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Palette Leuzoise E</span><strong class="score defaite">10–6<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours G</span><strong class="score victoire">11–5<span class="lecture-seule"> (Victoire)</span></strong><span>Ts Maulde A</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours G</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Essor Luna Marquain B</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span>Rppc Pecq C</span><strong class="score defaite">16–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Wodecq B</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours G</span><span class="score">À jouer</span><span>Palette Villoise Quievrain C</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Kitch Mouscron B</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span class="nous">Bon-Secours G</span><span class="score">Forfait général</span><span>Vaulx C</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span>Herseaux D</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours G</span><span class="score">À jouer</span><span>Allain E</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>Don Bosco F</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours G</span><span class="score">À jouer</span><span>Palette Leuzoise E</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span>Ts Maulde A</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span>Essor Luna Marquain B</span><span class="score">À jouer</span><span class="nous">Bon-Secours G</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours G</span><span class="score">À jouer</span><span>Rppc Pecq C</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9630_G" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-h">
+        <h2>Calendrier — Palette Bon-Secours H</h2>
+        <p class="resume">Division 4C - Prov. Hainaut - Hommes · 9<sup>e</sup> · 18 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>R.R. Basecles C</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours H</span><strong class="score defaite">0–16 <small>forfait</small><span class="lecture-seule"> (Défaite)</span></strong><span>Hyon - Cuesmes G</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>CP Montois G</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span>Dynamic Flenu B</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span class="nous">Bon-Secours H</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>CP Montois I</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Dour C</span><strong class="score defaite">9–7<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours H</span><strong class="score defaite">3–13<span class="lecture-seule"> (Défaite)</span></strong><span>Cajmir H</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span class="nous">Bon-Secours H</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>Hyon - Cuesmes K</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span>Palette Huissignies E</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Gpv Ath E</span><strong class="score defaite">15–1<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours H</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Colfontaine-Flenu E</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>R.R. Basecles C</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Hyon - Cuesmes G</span><span class="score">À jouer</span><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>CP Montois G</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>Dynamic Flenu B</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span>CP Montois I</span><span class="score">À jouer</span><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>Dour C</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>Cajmir H</span><span class="score">À jouer</span><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span>Hyon - Cuesmes K</span><span class="score">À jouer</span><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>Palette Huissignies E</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours H</span><span class="score">À jouer</span><span>Gpv Ath E</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Colfontaine-Flenu E</span><span class="score">À jouer</span><span class="nous">Bon-Secours H</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9631_H" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-i">
+        <h2>Calendrier — Palette Bon-Secours I</h2>
+        <p class="resume">Division 5C - Prov. Hainaut - Hommes · 7<sup>e</sup> · 22 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours I</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Royal Trefle Lens - Herchies D</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Lanh-Manh Wiers A</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours I</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Hensies A</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours I</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Huissignies F</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Acren E</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours I</span><strong class="score defaite">6–10<span class="lecture-seule"> (Défaite)</span></strong><span>Dour D</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Palette Leuzoise F</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span class="nous">Bon-Secours I</span><strong class="score nul">8–8<span class="lecture-seule"> (Match nul)</span></strong><span>R.R. Basecles D</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span>Palette De Blicquy B</span><strong class="score defaite">11–5<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours I</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Wodecq C</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span>Anvinoise A</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Royal Trefle Lens - Herchies D</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours I</span><span class="score">À jouer</span><span>Lanh-Manh Wiers A</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Hensies A</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Palette Huissignies F</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours I</span><span class="score">À jouer</span><span>Acren E</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Dour D</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours I</span><span class="score">À jouer</span><span>Palette Leuzoise F</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span>R.R. Basecles D</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours I</span><span class="score">À jouer</span><span>Palette De Blicquy B</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span>Wodecq C</span><span class="score">À jouer</span><span class="nous">Bon-Secours I</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours I</span><span class="score">À jouer</span><span>Anvinoise A</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9641_I" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-j">
+        <h2>Calendrier — Palette Bon-Secours J</h2>
+        <p class="resume">Division 5D - Prov. Hainaut - Hommes · 11<sup>e</sup> · 13 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>Neufvilles Senne I</span><strong class="score defaite">13–3<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours J</span><strong class="score defaite">1–15<span class="lecture-seule"> (Défaite)</span></strong><span>Acren D</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>Cajmir J</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span>Hyon - Cuesmes M</span><strong class="score defaite">15–1<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span class="nous">Bon-Secours J</span><strong class="score defaite">2–14<span class="lecture-seule"> (Défaite)</span></strong><span>Papignies B</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Royal Trefle Lens - Herchies E</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours J</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Villoise Quievrain D</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>R.p. Hellebecquoise C</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours J</span><strong class="score defaite">6–10<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Leuzoise G</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Royal Trefle Lens - Herchies C</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours J</span><strong class="score defaite">5–11<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Huissignies G</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>Neufvilles Senne I</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Acren D</span><span class="score">À jouer</span><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>Cajmir J</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>Hyon - Cuesmes M</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span>Papignies B</span><span class="score">À jouer</span><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>Royal Trefle Lens - Herchies E</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>Palette Villoise Quievrain D</span><span class="score">À jouer</span><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>R.p. Hellebecquoise C</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span>Palette Leuzoise G</span><span class="score">À jouer</span><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours J</span><span class="score">À jouer</span><span>Royal Trefle Lens - Herchies C</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Palette Huissignies G</span><span class="score">À jouer</span><span class="nous">Bon-Secours J</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9642_J" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-k">
+        <h2>Calendrier — Palette Bon-Secours K</h2>
+        <p class="resume">Division 6G - Prov. Hainaut - Hommes · 3<sup>e</sup> · 25 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span>Frameries G</span><strong class="score victoire">4–12<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span class="nous">Bon-Secours K</span><strong class="score victoire">10–6<span class="lecture-seule"> (Victoire)</span></strong><span>Palette Leuzoise H</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span>Palette Huissignies K</span><strong class="score victoire">0–16<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours K</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span class="nous">Bon-Secours K</span><strong class="score victoire">16–0<span class="lecture-seule"> (Victoire)</span></strong><span>Palette Villoise Quievrain I</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span class="nous">Bon-Secours K</span><strong class="score victoire">9–7<span class="lecture-seule"> (Victoire)</span></strong><span>Colfontaine-Flenu I</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span>Dour H</span><strong class="score victoire">0–16<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span class="nous">Bon-Secours K</span><strong class="score victoire">13–3<span class="lecture-seule"> (Victoire)</span></strong><span>Cajmir P</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours K</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span>Dour E</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours K</span><strong class="score victoire">14–2<span class="lecture-seule"> (Victoire)</span></strong><span>Neufvilles Senne O</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span class="nous">Bon-Secours K</span><span class="score">À jouer</span><span>Frameries G</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span>Palette Leuzoise H</span><span class="score">À jouer</span><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span class="nous">Bon-Secours K</span><span class="score">À jouer</span><span>Palette Huissignies K</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span class="nous">Bon-Secours K</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span>Palette Villoise Quievrain I</span><span class="score">À jouer</span><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span>Colfontaine-Flenu I</span><span class="score">À jouer</span><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span class="nous">Bon-Secours K</span><span class="score">À jouer</span><span>Dour H</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span>Cajmir P</span><span class="score">À jouer</span><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours K</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours K</span><span class="score">À jouer</span><span>Dour E</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span>Neufvilles Senne O</span><span class="score">À jouer</span><span class="nous">Bon-Secours K</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9659_K" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-l">
+        <h2>Calendrier — Palette Bon-Secours L</h2>
+        <p class="resume">Division 6D - Prov. Hainaut - Hommes · 8<sup>e</sup> · 14 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours L</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>Royal Trefle Lens - Herchies F</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Wodecq D</span><strong class="score defaite">12–4<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours L</span><strong class="score defaite">0–16 <small>forfait</small><span class="lecture-seule"> (Défaite)</span></strong><span>Palette Villoise Quievrain G</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours L</span><strong class="score defaite">2–14<span class="lecture-seule"> (Défaite)</span></strong><span>Gpv Ath L</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Gpv Ath O</span><strong class="score victoire">1–15<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Neufvilles Senne P</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours L</span><strong class="score defaite">4–12<span class="lecture-seule"> (Défaite)</span></strong><span>R.R. Basecles E</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Acren H</span><strong class="score victoire">7–9<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span>Hensies B</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours L</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span class="nous">Bon-Secours L</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Royal Trefle Lens - Herchies F</span><span class="score">À jouer</span><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours L</span><span class="score">À jouer</span><span>Wodecq D</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Palette Villoise Quievrain G</span><span class="score">À jouer</span><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Gpv Ath L</span><span class="score">À jouer</span><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours L</span><span class="score">À jouer</span><span>Gpv Ath O</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours L</span><span class="score">À jouer</span><span>Neufvilles Senne P</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>R.R. Basecles E</span><span class="score">À jouer</span><span class="nous">Bon-Secours L</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours L</span><span class="score">À jouer</span><span>Acren H</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours L</span><span class="score">À jouer</span><span>Hensies B</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours L</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours L</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9656_L" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="equipe-m">
+        <h2>Calendrier — Palette Bon-Secours M</h2>
+        <p class="resume">Division 6F - Prov. Hainaut - Hommes · 9<sup>e</sup> · 12 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Week-end du 19 sept.</span><span class="nous">Bon-Secours M</span><strong class="score defaite">0–16 <small>forfait</small><span class="lecture-seule"> (Défaite)</span></strong><span>Dour G</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 26 sept.</span><span>Ts Maulde C</span><strong class="score defaite">13–3<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 3 oct.</span><span class="nous">Bon-Secours M</span><strong class="score defaite">5–11<span class="lecture-seule"> (Défaite)</span></strong><span>Palette De Blicquy C</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 10 oct.</span><span class="nous">Bon-Secours M</span><strong class="score defaite">0–16<span class="lecture-seule"> (Défaite)</span></strong><span>Gpv Ath N</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 17 oct.</span><span>Gpv Ath Q</span><strong class="score victoire">6–10<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 31 oct.</span><span>Acren I</span><strong class="score defaite">9–7<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 7 nov.</span><span class="nous">Bon-Secours M</span><strong class="score defaite">3–13<span class="lecture-seule"> (Défaite)</span></strong><span>Lanh-Manh Wiers B</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 14 nov.</span><span>Acren F</span><strong class="score defaite">14–2<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 28 nov.</span><span class="nous">Bon-Secours M</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 5 déc.</span><span class="nous">Bon-Secours M</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Week-end du 12 déc.</span><span>R.p. Hellebecquoise E</span><strong class="score victoire">3–13<span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 16 janv.</span><span>Dour G</span><span class="score">À jouer</span><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 23 janv.</span><span class="nous">Bon-Secours M</span><span class="score">À jouer</span><span>Ts Maulde C</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 30 janv.</span><span>Palette De Blicquy C</span><span class="score">À jouer</span><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 févr.</span><span>Gpv Ath N</span><span class="score">À jouer</span><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 20 févr.</span><span class="nous">Bon-Secours M</span><span class="score">À jouer</span><span>Gpv Ath Q</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 6 mars</span><span class="nous">Bon-Secours M</span><span class="score">À jouer</span><span>Acren I</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 13 mars</span><span>Lanh-Manh Wiers B</span><span class="score">À jouer</span><span class="nous">Bon-Secours M</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 27 mars</span><span class="nous">Bon-Secours M</span><span class="score">À jouer</span><span>Acren F</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 10 avr.</span><span class="nous">Bon-Secours M</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 17 avr.</span><span class="nous">Bon-Secours M</span><span class="score">Pas de match</span><span>Exempt</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Week-end du 24 avr.</span><span class="nous">Bon-Secours M</span><span class="score">À jouer</span><span>R.p. Hellebecquoise E</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9658_M" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <article class="calendrier-equipe" id="dames-a">
+        <h2>Calendrier — Palette Bon-Secours A (Dames)</h2>
+        <p class="resume">Division 2A - Prov. Hainaut - Dames · 11<sup>e</sup> · 16 points</p>
+        <div class="barre-filtres">
+            <div class="filtres">
+                <label for="matchs-tous">Tous les matchs</label>
+                <label for="matchs-passes">Matchs passés</label>
+                <label for="matchs-venir">Matchs à venir</label>
+            </div>
+            <a class="lien-retour" href="#choix-equipe">← Retour aux équipes</a>
+        </div>
+        <ul class="rencontres">
+            <li class="rencontre passe"><span class="date">Semaine 1</span><span>Thuin C</span><strong class="score defaite">10–0<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 01</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 2</span><span class="nous">Bon-Secours A</span><strong class="score defaite">4–6<span class="lecture-seule"> (Défaite)</span></strong><span>Palette Leuzoise A</span><span class="semaine">Sem. 02</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 3</span><span>CP Montois B</span><strong class="score nul">5–5<span class="lecture-seule"> (Match nul)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 03</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 4</span><span>Gerpinnes C</span><strong class="score nul">5–5<span class="lecture-seule"> (Match nul)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 04</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 5</span><span class="nous">Bon-Secours A</span><strong class="score defaite">0–10<span class="lecture-seule"> (Défaite)</span></strong><span>Dour B</span><span class="semaine">Sem. 05</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 6</span><span>Kitch Mouscron A</span><strong class="score defaite">7–3<span class="lecture-seule"> (Défaite)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 06</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 7</span><span>Saint-Piat A</span><strong class="score nul">5–5<span class="lecture-seule"> (Match nul)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 07</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 8</span><span class="nous">Bon-Secours A</span><strong class="score defaite">0–10<span class="lecture-seule"> (Défaite)</span></strong><span>Royal Trefle Lens - Herchies A</span><span class="semaine">Sem. 08</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 9</span><span class="nous">Bon-Secours A</span><strong class="score defaite">2–8<span class="lecture-seule"> (Défaite)</span></strong><span>Hyon - Cuesmes D</span><span class="semaine">Sem. 09</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 10</span><span>R.R. Basecles A</span><strong class="score victoire">0–10 <small>forfait</small><span class="lecture-seule"> (Victoire)</span></strong><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 10</span></li>
+            <li class="rencontre passe"><span class="date">Semaine 11</span><span class="nous">Bon-Secours A</span><strong class="score defaite">1–9<span class="lecture-seule"> (Défaite)</span></strong><span>Neufvilles Senne H</span><span class="semaine">Sem. 11</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 12</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Thuin C</span><span class="semaine">Sem. 12</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 13</span><span>Palette Leuzoise A</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 13</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 14</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>CP Montois B</span><span class="semaine">Sem. 14</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 15</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Gerpinnes C</span><span class="semaine">Sem. 15</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 16</span><span>Dour B</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 16</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 17</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Kitch Mouscron A</span><span class="semaine">Sem. 17</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 18</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>Saint-Piat A</span><span class="semaine">Sem. 18</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 19</span><span>Royal Trefle Lens - Herchies A</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 19</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 20</span><span>Hyon - Cuesmes D</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 20</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 21</span><span class="nous">Bon-Secours A</span><span class="score">À jouer</span><span>R.R. Basecles A</span><span class="semaine">Sem. 21</span></li>
+            <li class="rencontre a-venir"><span class="date">Semaine 22</span><span>Neufvilles Senne H</span><span class="score">À jouer</span><span class="nous">Bon-Secours A</span><span class="semaine">Sem. 22</span></li>
+        </ul>
+        <p class="source">Feuilles de match et détails : <a href="https://resultats.aftt.be/index.php?type=3&amp;div_id=9675_A" target="_blank" rel="noopener">page AFTT de l’équipe</a>.</p>
+    </article>
+    <!-- /maj:calendriers -->
+    <div class="choix-equipe" id="choix-equipe">
+        <h2>Calendrier : choisissez une équipe</h2>
+        <div class="grille-equipes"><!-- maj:cartes -->
+            <a class="carte-equipe" href="#equipe-premiere">
+                <strong>Équipe première</strong>
+                <span>Superdivision · Messieurs · 8<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-a">
+                <strong>Palette Bon-Secours A</strong>
+                <span>Nat. 3C · Messieurs · 8<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-b">
+                <strong>Palette Bon-Secours B</strong>
+                <span>Div. 1A · Messieurs · 6<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-c">
+                <strong>Palette Bon-Secours C</strong>
+                <span>Div. 2A · Messieurs · 6<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-d">
+                <strong>Palette Bon-Secours D</strong>
+                <span>Div. 2B · Messieurs · 8<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-e">
+                <strong>Palette Bon-Secours E</strong>
+                <span>Div. 3B · Messieurs · 3<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-f">
+                <strong>Palette Bon-Secours F</strong>
+                <span>Div. 4A · Messieurs · 5<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-g">
+                <strong>Palette Bon-Secours G</strong>
+                <span>Div. 4B · Messieurs · 4<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-h">
+                <strong>Palette Bon-Secours H</strong>
+                <span>Div. 4C · Messieurs · 9<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-i">
+                <strong>Palette Bon-Secours I</strong>
+                <span>Div. 5C · Messieurs · 7<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-j">
+                <strong>Palette Bon-Secours J</strong>
+                <span>Div. 5D · Messieurs · 11<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-k">
+                <strong>Palette Bon-Secours K</strong>
+                <span>Div. 6G · Messieurs · 3<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-l">
+                <strong>Palette Bon-Secours L</strong>
+                <span>Div. 6D · Messieurs · 8<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#equipe-m">
+                <strong>Palette Bon-Secours M</strong>
+                <span>Div. 6F · Messieurs · 9<sup>e</sup></span>
+            </a>
+            <a class="carte-equipe" href="#dames-a">
+                <strong>Palette Bon-Secours A (Dames)</strong>
+                <span>Div. 2A · Dames · 11<sup>e</sup></span>
+            </a>
+        <!-- /maj:cartes --></div>
+    </div>
+    </div>
+</section>
+
+<section class="contenu competition" id="classements">
+    <div class="conteneur">
+        <h2>Classement des divisions</h2>
+        <div class="barre-filtres filtres-categorie">
+            <div class="filtres">
+                <label for="cat-toutes">Toutes</label>
+                <label for="cat-hommes">Hommes</label>
+                <label for="cat-dames">Dames</label>
+            </div>
+            <p class="aide">Touchez une de nos équipes (en rouge) pour voir ses résultats et ses prochaines rencontres.</p>
+        </div>
+        <div class="grille-divisions"><!-- maj:divisions -->
+            <article class="division ligne-hommes" id="division-9695">
+                <h3>Super Division - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">P.W. Diest</th><td>9</td><td>8</td><td>1</td><td>0</td><td><strong>26</strong></td></tr>
+                    <tr><td>2</td><th scope="row">TTC Sokah Hoboken</th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Mondial Express Virton</th><td>9</td><td>6</td><td>1</td><td>2</td><td><strong>22</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Patria Castellinoise</th><td>9</td><td>5</td><td>2</td><td>2</td><td><strong>21</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Logis Auderghem TT</th><td>9</td><td>4</td><td>2</td><td>3</td><td><strong>19</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Charleroi Villette Management</th><td>9</td><td>4</td><td>0</td><td>5</td><td><strong>17</strong></td></tr>
+                    <tr><td>7</td><th scope="row">TT Vedrinamur</th><td>9</td><td>2</td><td>2</td><td>5</td><td><strong>15</strong></td></tr>
+                    <tr class="notre-equipe"><td>8</td><th scope="row"><a href="#equipe-premiere">Palette Bon-Secours</a></th><td>9</td><td>2</td><td>1</td><td>6</td><td><strong>14</strong></td></tr>
+                    <tr><td>9</td><th scope="row">TT Don Bosco Tournai</th><td>9</td><td>1</td><td>0</td><td>8</td><td><strong>11</strong></td></tr>
+                    <tr><td>10</td><th scope="row">GTT Aye</th><td>9</td><td>0</td><td>1</td><td>8</td><td><strong>10</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9501">
+                <h3>Division 3C - National - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">CTT Minerois A</th><td>10</td><td>9</td><td>1</td><td>0</td><td><strong>29</strong></td></tr>
+                    <tr><td>2</td><th scope="row">CTT Braine l'Alleud C</th><td>10</td><td>7</td><td>1</td><td>2</td><td><strong>25</strong></td></tr>
+                    <tr><td>3</td><th scope="row">TTC Hasselt A</th><td>10</td><td>6</td><td>2</td><td>2</td><td><strong>24</strong></td></tr>
+                    <tr><td>4</td><th scope="row">TTC Hamme A</th><td>10</td><td>7</td><td>0</td><td>3</td><td><strong>24</strong></td></tr>
+                    <tr><td>5</td><th scope="row">TTC Nodo A</th><td>10</td><td>5</td><td>1</td><td>4</td><td><strong>21</strong></td></tr>
+                    <tr><td>6</td><th scope="row">T.T.C. Jong Gullegem B</th><td>10</td><td>5</td><td>2</td><td>3</td><td><strong>21</strong></td></tr>
+                    <tr><td>7</td><th scope="row">TT Vedrinamur B</th><td>10</td><td>4</td><td>2</td><td>4</td><td><strong>20</strong></td></tr>
+                    <tr class="notre-equipe"><td>8</td><th scope="row"><a href="#equipe-a">Palette Bon-Secours A</a></th><td>10</td><td>3</td><td>2</td><td>5</td><td><strong>18</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Royal Andenne TT A</th><td>10</td><td>2</td><td>1</td><td>7</td><td><strong>15</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Rttc Manage A</th><td>10</td><td>1</td><td>0</td><td>9</td><td><strong>12</strong></td></tr>
+                    <tr><td>11</td><th scope="row">P.W. Diest B</th><td>10</td><td>0</td><td>0</td><td>10</td><td><strong>10</strong></td></tr>
+                    <tr><td>12</td><th scope="row">TTK Turnhout A <small>(forfait général)</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9617">
+                <h3>Division 1A - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">CTT Frameries A</th><td>11</td><td>11</td><td>0</td><td>0</td><td><strong>33</strong></td></tr>
+                    <tr><td>2</td><th scope="row">TT Don Bosco Tournai C</th><td>11</td><td>10</td><td>0</td><td>1</td><td><strong>31</strong></td></tr>
+                    <tr><td>3</td><th scope="row">CP Luttre A</th><td>11</td><td>7</td><td>1</td><td>3</td><td><strong>26</strong></td></tr>
+                    <tr><td>4</td><th scope="row">CTT Chatelet Asbl B</th><td>11</td><td>6</td><td>1</td><td>4</td><td><strong>24</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Saint-Piat B</th><td>11</td><td>4</td><td>3</td><td>4</td><td><strong>22</strong></td></tr>
+                    <tr class="notre-equipe"><td>6</td><th scope="row"><a href="#equipe-b">Palette Bon-Secours B</a></th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>22</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Palette Neufvilles Senne C</th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>21</strong></td></tr>
+                    <tr><td>8</td><th scope="row">TT Les Templiers Estaimbourg A</th><td>11</td><td>5</td><td>0</td><td>6</td><td><strong>21</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Palette Le Roeulx-Ghislage B</th><td>11</td><td>2</td><td>2</td><td>7</td><td><strong>17</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Bosquet CTT NC A</th><td>11</td><td>2</td><td>1</td><td>8</td><td><strong>16</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Royal CTT Thuin B</th><td>11</td><td>2</td><td>0</td><td>9</td><td><strong>15</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Bhw CAJ-MIR St-Ghislain E</th><td>11</td><td>2</td><td>0</td><td>9</td><td><strong>15</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9619">
+                <h3>Division 2A - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Dynamic Flenu A</th><td>10</td><td>10</td><td>0</td><td>0</td><td><strong>30</strong></td></tr>
+                    <tr><td>2</td><th scope="row">CTT Ping 2000 Ecaussinnes A</th><td>10</td><td>8</td><td>1</td><td>1</td><td><strong>27</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Palette Leuzoise B</th><td>10</td><td>7</td><td>0</td><td>3</td><td><strong>24</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Dour Palette A</th><td>10</td><td>7</td><td>0</td><td>3</td><td><strong>24</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Huissignies A</th><td>10</td><td>7</td><td>0</td><td>3</td><td><strong>24</strong></td></tr>
+                    <tr class="notre-equipe"><td>6</td><th scope="row"><a href="#equipe-c">Palette Bon-Secours C</a></th><td>10</td><td>4</td><td>0</td><td>6</td><td><strong>18</strong></td></tr>
+                    <tr><td>7</td><th scope="row">CTT Stree A</th><td>10</td><td>3</td><td>1</td><td>6</td><td><strong>17</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Ping La Louviere D</th><td>10</td><td>3</td><td>0</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>9</td><th scope="row">TT Don Bosco Tournai D</th><td>10</td><td>3</td><td>0</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Bhw CAJ-MIR St-Ghislain F</th><td>10</td><td>2</td><td>0</td><td>8</td><td><strong>14</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Palette Le Roeulx-Ghislage C</th><td>10</td><td>0</td><td>0</td><td>10</td><td><strong>9</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Palette De Blicquy A <small>(forfait général)</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9620">
+                <h3>Division 2B - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">CTT Centre - Herseaux B</th><td>10</td><td>9</td><td>1</td><td>0</td><td><strong>29</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Royal TTC Allain A</th><td>10</td><td>8</td><td>2</td><td>0</td><td><strong>28</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Goliath Pays Vert Athois B</th><td>10</td><td>8</td><td>1</td><td>1</td><td><strong>27</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Leuzoise C</th><td>10</td><td>6</td><td>0</td><td>4</td><td><strong>22</strong></td></tr>
+                    <tr><td>5</td><th scope="row">CP Montois C</th><td>10</td><td>5</td><td>0</td><td>5</td><td><strong>20</strong></td></tr>
+                    <tr><td>6</td><th scope="row">CTT Buffalo Couillet Asbl A</th><td>10</td><td>5</td><td>0</td><td>5</td><td><strong>20</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Ping Pong Club Pecq B</th><td>10</td><td>5</td><td>0</td><td>5</td><td><strong>20</strong></td></tr>
+                    <tr class="notre-equipe"><td>8</td><th scope="row"><a href="#equipe-d">Palette Bon-Secours D</a></th><td>10</td><td>3</td><td>0</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Bhw CAJ-MIR St-Ghislain G</th><td>10</td><td>2</td><td>0</td><td>8</td><td><strong>13</strong></td></tr>
+                    <tr><td>10</td><th scope="row">CP Luttre B</th><td>10</td><td>1</td><td>0</td><td>9</td><td><strong>12</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Royal CTT Kitch Mouscron A</th><td>10</td><td>1</td><td>0</td><td>9</td><td><strong>12</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Snooping Mouscron A <small>(forfait général)</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9624">
+                <h3>Division 3B - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Goliath Pays Vert Athois D</th><td>10</td><td>9</td><td>0</td><td>1</td><td><strong>28</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Palette Colfontaine-Flenu B</th><td>10</td><td>7</td><td>1</td><td>2</td><td><strong>25</strong></td></tr>
+                    <tr class="notre-equipe"><td>3</td><th scope="row"><a href="#equipe-e">Palette Bon-Secours E</a></th><td>10</td><td>6</td><td>1</td><td>3</td><td><strong>23</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Huissignies B</th><td>10</td><td>5</td><td>1</td><td>4</td><td><strong>21</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Saint-Piat D</th><td>10</td><td>5</td><td>1</td><td>4</td><td><strong>21</strong></td></tr>
+                    <tr><td>6</td><th scope="row">TT Don Bosco Tournai E</th><td>10</td><td>5</td><td>0</td><td>5</td><td><strong>19</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Palette Neufvilles Senne F</th><td>10</td><td>4</td><td>1</td><td>5</td><td><strong>19</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Raquette Rouge Basecles A</th><td>10</td><td>4</td><td>0</td><td>6</td><td><strong>18</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Royal CTT Peissant-Vellereille A</th><td>10</td><td>4</td><td>1</td><td>5</td><td><strong>18</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Royal Trefle Lens - Herchies A</th><td>10</td><td>1</td><td>3</td><td>6</td><td><strong>15</strong></td></tr>
+                    <tr><td>11</td><th scope="row">TT Les Templiers Estaimbourg C</th><td>10</td><td>0</td><td>1</td><td>9</td><td><strong>9</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Royal TTC Allain D <small>(forfait général)</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9629">
+                <h3>Division 4A - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">CTT Centre - Herseaux C</th><td>11</td><td>11</td><td>0</td><td>0</td><td><strong>33</strong></td></tr>
+                    <tr><td>2</td><th scope="row">TT Dottignies A</th><td>11</td><td>9</td><td>0</td><td>2</td><td><strong>29</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Essor Luna Marquain A</th><td>11</td><td>7</td><td>0</td><td>4</td><td><strong>25</strong></td></tr>
+                    <tr><td>4</td><th scope="row">ETT Vaulx B</th><td>11</td><td>6</td><td>1</td><td>4</td><td><strong>24</strong></td></tr>
+                    <tr class="notre-equipe"><td>5</td><th scope="row"><a href="#equipe-f">Palette Bon-Secours F</a></th><td>11</td><td>6</td><td>1</td><td>4</td><td><strong>24</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Palette Leuzoise D</th><td>11</td><td>7</td><td>0</td><td>4</td><td><strong>24</strong></td></tr>
+                    <tr><td>7</td><th scope="row">CTT Centre - Herseaux E</th><td>11</td><td>5</td><td>0</td><td>6</td><td><strong>21</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Royal CTT Kitch Mouscron C</th><td>11</td><td>3</td><td>1</td><td>7</td><td><strong>18</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Snooping Mouscron C</th><td>11</td><td>3</td><td>1</td><td>7</td><td><strong>18</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Royal TTC Allain F</th><td>11</td><td>3</td><td>0</td><td>8</td><td><strong>17</strong></td></tr>
+                    <tr><td>11</td><th scope="row">TT Don Bosco Tournai G</th><td>11</td><td>1</td><td>2</td><td>8</td><td><strong>15</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Rppc Antoing B</th><td>11</td><td>2</td><td>0</td><td>9</td><td><strong>15</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9630">
+                <h3>Division 4B - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Ping Pong Club Pecq C</th><td>10</td><td>9</td><td>0</td><td>1</td><td><strong>28</strong></td></tr>
+                    <tr><td>2</td><th scope="row">CTT Centre - Herseaux D</th><td>10</td><td>6</td><td>0</td><td>4</td><td><strong>22</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Palette Leuzoise E</th><td>10</td><td>5</td><td>2</td><td>3</td><td><strong>22</strong></td></tr>
+                    <tr class="notre-equipe"><td>4</td><th scope="row"><a href="#equipe-g">Palette Bon-Secours G</a></th><td>10</td><td>6</td><td>0</td><td>4</td><td><strong>22</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Royal CTT Kitch Mouscron B</th><td>10</td><td>5</td><td>1</td><td>4</td><td><strong>21</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Essor Luna Marquain B</th><td>10</td><td>5</td><td>1</td><td>4</td><td><strong>21</strong></td></tr>
+                    <tr><td>7</td><th scope="row">TT Don Bosco Tournai F</th><td>10</td><td>3</td><td>3</td><td>4</td><td><strong>19</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Royal TTC Allain E</th><td>10</td><td>4</td><td>1</td><td>5</td><td><strong>18</strong></td></tr>
+                    <tr><td>9</td><th scope="row">El Paraplu Wodecq B</th><td>10</td><td>3</td><td>0</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Palette Villoise Quievrain C</th><td>10</td><td>3</td><td>0</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Top Spin Maulde A</th><td>10</td><td>2</td><td>0</td><td>8</td><td><strong>14</strong></td></tr>
+                    <tr><td>12</td><th scope="row">ETT Vaulx C <small>(forfait général)</small></th><td>0</td><td>0</td><td>0</td><td>0</td><td><strong>0</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9631">
+                <h3>Division 4C - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Dynamic Flenu B</th><td>11</td><td>10</td><td>1</td><td>0</td><td><strong>32</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Goliath Pays Vert Athois E</th><td>11</td><td>10</td><td>0</td><td>1</td><td><strong>31</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Bhw CAJ-MIR St-Ghislain H</th><td>11</td><td>9</td><td>1</td><td>1</td><td><strong>30</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Rtt Aedec Hyon - Cuesmes G</th><td>11</td><td>7</td><td>0</td><td>4</td><td><strong>25</strong></td></tr>
+                    <tr><td>5</td><th scope="row">CP Montois I</th><td>11</td><td>5</td><td>2</td><td>4</td><td><strong>23</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Dour Palette C</th><td>11</td><td>6</td><td>0</td><td>5</td><td><strong>23</strong></td></tr>
+                    <tr><td>7</td><th scope="row">CP Montois G</th><td>11</td><td>4</td><td>1</td><td>6</td><td><strong>20</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Palette Huissignies E</th><td>11</td><td>4</td><td>0</td><td>7</td><td><strong>19</strong></td></tr>
+                    <tr class="notre-equipe"><td>9</td><th scope="row"><a href="#equipe-h">Palette Bon-Secours H</a></th><td>11</td><td>3</td><td>2</td><td>6</td><td><strong>18</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Rtt Aedec Hyon - Cuesmes K</th><td>11</td><td>2</td><td>1</td><td>8</td><td><strong>16</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Raquette Rouge Basecles C</th><td>11</td><td>1</td><td>1</td><td>9</td><td><strong>14</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Palette Colfontaine-Flenu E</th><td>11</td><td>0</td><td>1</td><td>10</td><td><strong>12</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9641">
+                <h3>Division 5C - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">TT Hensies A</th><td>11</td><td>10</td><td>0</td><td>1</td><td><strong>31</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Palette Leuzoise F</th><td>11</td><td>8</td><td>1</td><td>2</td><td><strong>28</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Lanh-Manh Wiers A</th><td>11</td><td>7</td><td>1</td><td>3</td><td><strong>26</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Royal CTT Acren E</th><td>11</td><td>6</td><td>0</td><td>5</td><td><strong>23</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Huissignies F</th><td>11</td><td>6</td><td>0</td><td>5</td><td><strong>23</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Dour Palette D</th><td>11</td><td>5</td><td>2</td><td>4</td><td><strong>23</strong></td></tr>
+                    <tr class="notre-equipe"><td>7</td><th scope="row"><a href="#equipe-i">Palette Bon-Secours I</a></th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>22</strong></td></tr>
+                    <tr><td>8</td><th scope="row">El Paraplu Wodecq C</th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>22</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Palette De Blicquy B</th><td>11</td><td>4</td><td>1</td><td>6</td><td><strong>20</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Palette Anvinoise A</th><td>11</td><td>3</td><td>1</td><td>7</td><td><strong>18</strong></td></tr>
+                    <tr><td>11</td><th scope="row">Raquette Rouge Basecles D</th><td>11</td><td>1</td><td>2</td><td>8</td><td><strong>15</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Royal Trefle Lens - Herchies D</th><td>11</td><td>1</td><td>0</td><td>10</td><td><strong>13</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9642">
+                <h3>Division 5D - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Bhw CAJ-MIR St-Ghislain J</th><td>11</td><td>11</td><td>0</td><td>0</td><td><strong>33</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Royal CTT Acren D</th><td>11</td><td>10</td><td>0</td><td>1</td><td><strong>31</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Palette Friends Papignies B</th><td>11</td><td>8</td><td>0</td><td>3</td><td><strong>27</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Villoise Quievrain D</th><td>11</td><td>8</td><td>0</td><td>3</td><td><strong>27</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Rtt Aedec Hyon - Cuesmes M</th><td>11</td><td>5</td><td>2</td><td>4</td><td><strong>23</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Palette Leuzoise G</th><td>11</td><td>5</td><td>2</td><td>4</td><td><strong>23</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Palette Neufvilles Senne I</th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>22</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Royale Palette Hellebecquoise C</th><td>11</td><td>4</td><td>0</td><td>7</td><td><strong>19</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Palette Huissignies G</th><td>11</td><td>3</td><td>1</td><td>7</td><td><strong>18</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Royal Trefle Lens - Herchies C</th><td>11</td><td>3</td><td>0</td><td>8</td><td><strong>17</strong></td></tr>
+                    <tr class="notre-equipe"><td>11</td><th scope="row"><a href="#equipe-j">Palette Bon-Secours J</a></th><td>11</td><td>1</td><td>0</td><td>10</td><td><strong>13</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Royal Trefle Lens - Herchies E</th><td>11</td><td>0</td><td>0</td><td>11</td><td><strong>10</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9659">
+                <h3>Division 6G - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Palette Leuzoise H</th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Dour Palette E</th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr class="notre-equipe"><td>3</td><th scope="row"><a href="#equipe-k">Palette Bon-Secours K</a></th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr><td>4</td><th scope="row">CTT Frameries G</th><td>9</td><td>5</td><td>1</td><td>3</td><td><strong>20</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Neufvilles Senne O</th><td>9</td><td>5</td><td>0</td><td>4</td><td><strong>19</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Palette Huissignies K</th><td>9</td><td>4</td><td>0</td><td>5</td><td><strong>17</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Bhw CAJ-MIR St-Ghislain P</th><td>9</td><td>2</td><td>1</td><td>6</td><td><strong>14</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Palette Colfontaine-Flenu I</th><td>9</td><td>2</td><td>1</td><td>6</td><td><strong>14</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Dour Palette H</th><td>9</td><td>1</td><td>0</td><td>8</td><td><strong>11</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Palette Villoise Quievrain I</th><td>9</td><td>0</td><td>1</td><td>8</td><td><strong>10</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9656">
+                <h3>Division 6D - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Goliath Pays Vert Athois L</th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr><td>2</td><th scope="row">TT Hensies B</th><td>9</td><td>7</td><td>1</td><td>1</td><td><strong>24</strong></td></tr>
+                    <tr><td>3</td><th scope="row">El Paraplu Wodecq D</th><td>9</td><td>7</td><td>1</td><td>1</td><td><strong>24</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Villoise Quievrain G</th><td>9</td><td>5</td><td>1</td><td>3</td><td><strong>20</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Raquette Rouge Basecles E</th><td>9</td><td>5</td><td>0</td><td>4</td><td><strong>19</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Royal CTT Acren H</th><td>9</td><td>4</td><td>0</td><td>5</td><td><strong>17</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Royal Trefle Lens - Herchies F</th><td>9</td><td>3</td><td>1</td><td>5</td><td><strong>16</strong></td></tr>
+                    <tr class="notre-equipe"><td>8</td><th scope="row"><a href="#equipe-l">Palette Bon-Secours L</a></th><td>9</td><td>3</td><td>0</td><td>6</td><td><strong>14</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Palette Neufvilles Senne P</th><td>9</td><td>1</td><td>0</td><td>8</td><td><strong>11</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Goliath Pays Vert Athois O</th><td>9</td><td>0</td><td>0</td><td>9</td><td><strong>9</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-hommes" id="division-9658">
+                <h3>Division 6F - Prov. Hainaut - Hommes</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Royal CTT Acren F</th><td>9</td><td>9</td><td>0</td><td>0</td><td><strong>27</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Lanh-Manh Wiers B</th><td>9</td><td>8</td><td>0</td><td>1</td><td><strong>25</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Top Spin Maulde C</th><td>9</td><td>7</td><td>0</td><td>2</td><td><strong>23</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette De Blicquy C</th><td>9</td><td>5</td><td>0</td><td>4</td><td><strong>19</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Goliath Pays Vert Athois N</th><td>9</td><td>5</td><td>0</td><td>4</td><td><strong>19</strong></td></tr>
+                    <tr><td>6</td><th scope="row">Goliath Pays Vert Athois Q</th><td>9</td><td>4</td><td>0</td><td>5</td><td><strong>17</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Dour Palette G</th><td>9</td><td>2</td><td>0</td><td>7</td><td><strong>13</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Royal CTT Acren I</th><td>9</td><td>2</td><td>0</td><td>7</td><td><strong>12</strong></td></tr>
+                    <tr class="notre-equipe"><td>9</td><th scope="row"><a href="#equipe-m">Palette Bon-Secours M</a></th><td>9</td><td>2</td><td>0</td><td>7</td><td><strong>12</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Royale Palette Hellebecquoise E</th><td>9</td><td>1</td><td>0</td><td>8</td><td><strong>11</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+            <article class="division ligne-dames" id="division-9675">
+                <h3>Division 2A - Prov. Hainaut - Dames</h3>
+                <table>
+                    <thead>
+                    <tr><th scope="col">#</th><th scope="col">Équipe</th><th scope="col"><abbr title="Matchs joués">J</abbr></th><th scope="col"><abbr title="Victoires">V</abbr></th><th scope="col"><abbr title="Matchs nuls">N</abbr></th><th scope="col"><abbr title="Défaites">D</abbr></th><th scope="col"><abbr title="Points">Pts</abbr></th></tr>
+                    </thead>
+                    <tbody>
+                    <tr><td>1</td><th scope="row">Royal CTT Kitch Mouscron A</th><td>11</td><td>9</td><td>2</td><td>0</td><td><strong>31</strong></td></tr>
+                    <tr><td>2</td><th scope="row">Royal Trefle Lens - Herchies A</th><td>11</td><td>8</td><td>2</td><td>1</td><td><strong>29</strong></td></tr>
+                    <tr><td>3</td><th scope="row">Rtt Aedec Hyon - Cuesmes D</th><td>11</td><td>8</td><td>0</td><td>3</td><td><strong>27</strong></td></tr>
+                    <tr><td>4</td><th scope="row">Palette Saint-Piat A</th><td>11</td><td>7</td><td>1</td><td>3</td><td><strong>26</strong></td></tr>
+                    <tr><td>5</td><th scope="row">Palette Leuzoise A</th><td>11</td><td>6</td><td>0</td><td>5</td><td><strong>23</strong></td></tr>
+                    <tr><td>6</td><th scope="row">CP Montois B</th><td>11</td><td>5</td><td>1</td><td>5</td><td><strong>22</strong></td></tr>
+                    <tr><td>7</td><th scope="row">Dour Palette B</th><td>11</td><td>4</td><td>1</td><td>6</td><td><strong>20</strong></td></tr>
+                    <tr><td>8</td><th scope="row">Palette Neufvilles Senne H</th><td>11</td><td>4</td><td>1</td><td>6</td><td><strong>20</strong></td></tr>
+                    <tr><td>9</td><th scope="row">Gerpinnes C</th><td>11</td><td>3</td><td>2</td><td>6</td><td><strong>19</strong></td></tr>
+                    <tr><td>10</td><th scope="row">Royal CTT Thuin C</th><td>11</td><td>4</td><td>0</td><td>7</td><td><strong>18</strong></td></tr>
+                    <tr class="notre-equipe"><td>11</td><th scope="row"><a href="#dames-a">Palette Bon-Secours A</a></th><td>11</td><td>1</td><td>3</td><td>7</td><td><strong>16</strong></td></tr>
+                    <tr><td>12</td><th scope="row">Raquette Rouge Basecles A</th><td>11</td><td>0</td><td>1</td><td>10</td><td><strong>11</strong></td></tr>
+                    </tbody>
+                </table>
+            </article>
+        <!-- /maj:divisions --></div>
+    </div>
+</section>
+</main>
+
+	<footer class="pied">
+		<p>La Palette Bon-Secours · Péruwelz (Fondé en 1969 · Matricule H.290)</p>
+		<p>
+			<a href="https://www.facebook.com/groups/59143384243" target="_blank" rel="noopener" class="lien-facebook-inline">
+				<img src="img/logo_facebook.webp" alt="Icône Facebook" class="icone-fb">
+			</a>
+		</p>
+	</footer>
+</body>
+</html>
