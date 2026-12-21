@@ -1,0 +1,53 @@
+# Met à jour les classements et le calendrier depuis l'AFTT, puis publie le site.
+name: Mise à jour AFTT et publication
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * *'    # chaque matin
+    - cron: '17 21 * * *'   # chaque soir, après les matchs
+  workflow_dispatch:        # bouton « Run workflow »
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - name: Lire les données de l'AFTT
+        id: aftt
+        continue-on-error: true
+        run: node maj/maj.mjs
+      - name: Enregistrer les pages
+        if: steps.aftt.outcome == 'success'
+        run: |
+          git config user.name "mise-a-jour"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add competition.html
+          git diff --cached --quiet || (git commit -m "Mise à jour AFTT" && git push)
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .
+      - id: publication
+        uses: actions/deploy-pages@v5
+      - name: Signaler si l'AFTT n'a pas répondu
+        if: steps.aftt.outcome == 'failure'
+        run: |
+          echo "Site publié avec les anciennes données : l'AFTT n'a pas répondu."
+          exit 1
